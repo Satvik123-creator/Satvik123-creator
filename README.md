@@ -3,8 +3,8 @@
 
 Email Me 👉 ✉️ **satviksrivastava80@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
+- 🔭 **I’m currently final year b-tech computer science and engineering student @NIT Hamirpur
+- 🌱 **I’m a MERN stack developer.
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** satviksrivastava80@gmail.com
 - 😄 **Pronouns:** Satvik
